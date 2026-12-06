@@ -17,9 +17,9 @@ import KdVLean.OperatorIdeals  -- operator library on its own
 
 ### Real line: `KdV.unified_bounded_spatialEquicontinuous_orbit`
 
-For each real $s\ge-1$ and $M\ge0$ there is $B=B(s,M)\ge0$ such that the following holds for every set $S$ of real Schwartz profiles with $\|q_0\|_{H^s}\le M$ for all $q_0\in S$, and every family of supplied KdV trajectories $q(q_0,t)$ with $q(q_0,0)=q_0$.
+For each real $s\ge-1$ and $M\ge0$ there is $B=B(s,M)\ge0$ such that the following holds for every set $S$ of real Schwartz profiles with $\Vert q_0\Vert_{H^s}\le M$ for all $q_0\in S$, and every family of supplied KdV trajectories $q(q_0,t)$ with $q(q_0,0)=q_0$.
 
-- $\|q(q_0,t)\|_{H^s}\le B$ for every $q_0\in S$ and $t\in\mathbb R$. The bound $B$ is chosen before $S$ and $q$.
+- $\Vert q(q_0,t)\Vert_{H^s}\le B$ for every $q_0\in S$ and $t\in\mathbb R$. The bound $B$ is chosen before $S$ and $q$.
 - If $S$ is spatially equicontinuous in $H^s$, the full orbit has uniformly vanishing $H^s$ Fourier tails and is spatially equicontinuous. Each cutoff or translation radius works for all members and all times at once.
 - For each $q_0\in S$, the map $t\mapsto q(q_0,t)$ is continuous into $H^s$.
 
