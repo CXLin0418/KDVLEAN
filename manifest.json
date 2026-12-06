@@ -1,0 +1,49 @@
+{
+  "name": "KDVLEAN",
+  "version": "1.0.0",
+  "root_import": "KdVLean",
+  "lean_toolchain": "leanprover/lean4:v4.34.1",
+  "mathlib_revision": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "main_theorems": [
+    {
+      "name": "KdV.unified_bounded_spatialEquicontinuous_orbit",
+      "module": "KdVLean.UnifiedOrbit",
+      "geometry": "real line",
+      "summary": "For s >= -1 and M >= 0: uniform H^s orbit bound chosen before the data; initial H^s spatial equicontinuity propagates to uniform Fourier-tail decay and spatial equicontinuity of the full orbit; each trajectory is continuous into H^s."
+    },
+    {
+      "name": "KdV.Stage5.periodic_bounded_spatialEquicontinuous_orbit",
+      "module": "KdVLean.Stage5.Main",
+      "geometry": "circle R/Z",
+      "summary": "The same three conclusions for supplied trajectories with smooth real periodic slices; the norm includes the zero mode and uses frequencies 2*pi*j."
+    }
+  ],
+  "components": [
+    {
+      "name": "KdV.alpha_poisson_kdv_eq_zero",
+      "module": "KdVLean.AlphaBracket",
+      "summary": "The trace series alpha Poisson-commutes with the KdV Hamiltonian."
+    },
+    {
+      "name": "KdV.alpha_conserved_on_domain",
+      "module": "KdVLean.AlphaConservation",
+      "summary": "At fixed kappa > 0, alpha is conserved along a supplied trajectory in the Hilbert-Schmidt smallness domain."
+    },
+    {
+      "name": "KdV.OperatorIdeals.TraceClass.trace_rankOne",
+      "module": "KdVLean.OperatorIdeals.TraceClassRankOne",
+      "summary": "Trace of a rank-one operator."
+    },
+    {
+      "name": "KdV.trace_kernel_product",
+      "module": "KdVLean.OperatorIdeals.KernelTrace",
+      "summary": "Trace of a product of two square-integrable kernel operators."
+    },
+    {
+      "name": "KdV.OperatorIdeals.tracePow_hasFDerivAt",
+      "module": "KdVLean.OperatorIdeals.TracePolynomial",
+      "summary": "Frechet derivative of trace powers, for finite trace polynomials."
+    }
+  ]
+}

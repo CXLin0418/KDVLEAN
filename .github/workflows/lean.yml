@@ -1,0 +1,27 @@
+name: Lean build and audit
+
+on: [push, pull_request, workflow_dispatch]
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Elan
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y elan
+          lean --version
+      - name: Fetch the Mathlib cache for the imported modules
+        run: grep -hr '^import Mathlib' KdVLean | cut -d' ' -f2 | sort -u | xargs lake exe cache get
+      - name: Build the library
+        run: lake build
+      - name: Audit the axioms of every theorem
+        run: lake env lean scripts/AuditAxioms.lean
+      - name: Replay the two main modules in the kernel
+        run: |
+          lake env leanchecker --verbose KdVLean.UnifiedOrbit
+          lake env leanchecker --verbose KdVLean.Stage5.Main

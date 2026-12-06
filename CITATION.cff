@@ -1,0 +1,26 @@
+# Citation format version; this is not the KDVLEAN software version.
+cff-version: 1.2.0
+message: >-
+  If you use KDVLEAN, please cite it as below and identify the release or
+  commit you used.
+type: software
+title: "KDVLEAN"
+version: "1.0.0"
+license: Apache-2.0
+authors:
+  - family-names: "Chen"
+    given-names: "Xilin"
+repository-code: "https://github.com/CXLin0418/KDVLEAN"
+abstract: >-
+  A modular Lean development of trace-series conservation, uniform Sobolev
+  bounds and spatial equicontinuity for supplied KdV trajectories on the
+  real line (real Schwartz profiles) and the unit circle (smooth real
+  periodic profiles). The library also includes reusable Hilbert-Schmidt,
+  trace-class and finite trace-calculus components.
+keywords:
+  - Korteweg-de Vries equation
+  - Sobolev spaces
+  - spatial equicontinuity
+  - trace ideals
+  - formalized mathematics
+  - Lean
