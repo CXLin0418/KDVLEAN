@@ -16,19 +16,19 @@
       "name": "KdV.Stage5.periodic_bounded_spatialEquicontinuous_orbit",
       "module": "KdVLean.Stage5.Main",
       "geometry": "circle R/Z",
-      "summary": "The same three conclusions for supplied trajectories with smooth real periodic slices; the norm includes the zero mode and uses frequencies 2*pi*j."
+      "summary": "The same three conclusions for supplied trajectories of smooth real period-one profiles satisfying KdV.Stage5.IsPeriodicSolution; the norm includes the zero mode and uses frequencies 2*pi*j."
     }
   ],
   "components": [
     {
       "name": "KdV.alpha_poisson_kdv_eq_zero",
       "module": "KdVLean.AlphaBracket",
-      "summary": "The trace series alpha Poisson-commutes with the KdV Hamiltonian."
+      "summary": "At fixed kappa > 0, the Poisson bracket of the trace series alpha with the KdV Hamiltonian vanishes at every real Schwartz profile in the Hilbert-Schmidt smallness domain."
     },
     {
       "name": "KdV.alpha_conserved_on_domain",
       "module": "KdVLean.AlphaConservation",
-      "summary": "At fixed kappa > 0, alpha is conserved along a supplied trajectory in the Hilbert-Schmidt smallness domain."
+      "summary": "At fixed kappa > 0, alpha keeps its time-zero value along a supplied trajectory that stays in the Hilbert-Schmidt smallness domain throughout its time interval."
     },
     {
       "name": "KdV.OperatorIdeals.TraceClass.trace_rankOne",

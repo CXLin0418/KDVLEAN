@@ -27,11 +27,11 @@ A supplied trajectory satisfies `IsSchwartzSolution Set.univ`: at each time one 
 
 ### Circle $\mathbb R/\mathbb Z$: `KdV.Stage5.periodic_bounded_spatialEquicontinuous_orbit`
 
-The same three conclusions hold for supplied trajectories with smooth real periodic slices. The periodic norm includes the zero mode and uses the frequencies $2\pi j$.
+The same three conclusions hold on the circle, with $B$ again chosen before the set of initial profiles and the trajectories. Profiles are smooth real functions of period one. A supplied trajectory satisfies `KdV.Stage5.IsPeriodicSolution`: at each real time one smooth periodic velocity is the time derivative in both $H^{-1}$ and $H^1$, and it equals $-q_{xxx}+6qq_x$ pointwise. As on the line, existence and uniqueness lie outside the theorem. The periodic norm includes the zero mode and uses the frequencies $2\pi j$.
 
 ### Components
 
-- `KdV.alpha_poisson_kdv_eq_zero` and `KdV.alpha_conserved_on_domain`: the trace series $\alpha$ Poisson-commutes with $H_{\mathrm{KdV}}$, and at fixed $\kappa>0$ it is conserved along a supplied trajectory in the Hilbert–Schmidt smallness domain.
+- `KdV.alpha_poisson_kdv_eq_zero` and `KdV.alpha_conserved_on_domain`: fix $\kappa>0$. The smallness domain is the set of profiles $q$ whose sandwiched operator $A_\kappa(q)$ has Hilbert–Schmidt norm less than $1$. At every real Schwartz profile in this domain, the Poisson bracket of the trace series $\alpha$ with $H_{\mathrm{KdV}}$ vanishes. Along a supplied trajectory that stays in the domain throughout its time interval, $\alpha$ keeps its value at time zero.
 - `KdV.OperatorIdeals`: Hilbert–Schmidt and trace-class operators, traces of products of square-integrable kernels and derivatives of finite trace polynomials. This part does not depend on KdV.
 
 [`manifest.json`](manifest.json) lists these declarations and their modules.
@@ -68,7 +68,9 @@ lake env leanchecker --verbose KdVLean.Stage5.Main
 
 The author chose the problem, divided the proof into stages, wrote the initial notes for the author-led components, and determined the target statements and proof routes. OpenAI's GPT-6 Astra model, used through ChatGPT and its coding agent Codex, helped expand the lemmas and theorems into proof targets, organize their dependencies and generate the proof scripts, which Lean then checked. The author reviewed the definitions and both formal statements on 28 November 2026 and is responsible for all mathematical claims.
 
-Before release, these exact sources passed a full build, the axiom audit and a fresh kernel replay on macOS, and an independent statement comparison and NanoDa kernel check on Linux. A paper describing the mathematics, the method and the verification is in preparation. Those records will be released with it.
+Before release, these exact sources passed a full build, the axiom audit and a fresh kernel replay on macOS. On Linux, independent restatements of both main theorems, written with Mathlib definitions only, passed a comparator and NanoDa kernel check. A paper describing the mathematics, the method and the verification is in preparation. Those records will be released with it.
+
+Comments in the sources carry labels such as `F02`, `C04` or `S2-01`, and some mention a guideline or a source text. These refer to the author's staged proof notes, which will also be released with the paper.
 
 ## Mathematical background
 
