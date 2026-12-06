@@ -10,7 +10,7 @@
       "name": "KdV.unified_bounded_spatialEquicontinuous_orbit",
       "module": "KdVLean.UnifiedOrbit",
       "geometry": "real line",
-      "summary": "For s >= -1 and M >= 0: uniform H^s orbit bound chosen before the data; initial H^s spatial equicontinuity propagates to uniform Fourier-tail decay and spatial equicontinuity of the full orbit; each trajectory is continuous into H^s."
+      "summary": "For s >= -1 and M >= 0: an H^s bound valid at all times, chosen before the data; initial H^s spatial equicontinuity propagates to uniform Fourier-tail decay and spatial equicontinuity at all times; each trajectory is continuous into H^s."
     },
     {
       "name": "KdV.Stage5.periodic_bounded_spatialEquicontinuous_orbit",

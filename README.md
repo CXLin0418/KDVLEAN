@@ -1,6 +1,6 @@
 # KDVLEAN
 
-A Lean 4 formalization, built on Mathlib, of uniform Sobolev bounds and spatial equicontinuity for KdV orbits on the real line and on the circle, for every real $s\ge-1$.
+A Lean 4 formalization, built on Mathlib, of uniform-in-time Sobolev bounds and spatial equicontinuity for solutions of the KdV equation on the real line and on the circle, for every real $s\ge-1$.
 
 The development is complete. Both main theorems are proved with no `sorry`, and every theorem in the library uses only Lean's standard axioms `propext`, `Classical.choice` and `Quot.sound`. The library has about 30,000 lines of Lean in 242 files, under the namespace `KdV`.
 
@@ -20,7 +20,7 @@ import KdVLean.OperatorIdeals  -- operator library on its own
 For each real $s\ge-1$ and $M\ge0$ there is $B=B(s,M)\ge0$ such that the following holds for every set $S$ of real Schwartz profiles with $\Vert q_0\Vert_{H^s}\le M$ for all $q_0\in S$, and every family of supplied KdV trajectories $q(q_0,t)$ with $q(q_0,0)=q_0$.
 
 - $\Vert q(q_0,t)\Vert_{H^s}\le B$ for every $q_0\in S$ and $t\in\mathbb R$. The bound $B$ is chosen before $S$ and $q$.
-- If $S$ is spatially equicontinuous in $H^s$, the full orbit has uniformly vanishing $H^s$ Fourier tails and is spatially equicontinuous. Each cutoff or translation radius works for all members and all times at once.
+- If $S$ is spatially equicontinuous in $H^s$, then the set of all $q(q_0,t)$, over $q_0\in S$ and $t\in\mathbb R$, has uniformly vanishing $H^s$ Fourier tails and is spatially equicontinuous. Each cutoff or translation radius works for all members and all times at once.
 - For each $q_0\in S$, the map $t\mapsto q(q_0,t)$ is continuous into $H^s$.
 
 A supplied trajectory satisfies `IsSchwartzSolution Set.univ`: at each time one Schwartz velocity is the time derivative in both $H^{-1}$ and $H^1$, and it equals $-q_{xxx}+6qq_x$ pointwise. Existence, uniqueness and rough initial data lie outside the theorem. The squared $H^s$ norm uses the weight $(1+\xi^2)^s$.
@@ -74,7 +74,7 @@ Comments in the sources carry labels such as `F02`, `C04` or `S2-01`, and some m
 
 ## Mathematical background
 
-Killip, Vişan and Zhang proved uniform Sobolev bounds for $-1\le s<1$ on $\mathbb R$ and $\mathbb T$ through the trace series of a renormalized perturbation determinant. Their construction is the starting point here. On the line, Koch and Tataru constructed conserved energies for every $s\ge-1$. Killip and Vişan established $H^{-1}$ boundedness and equicontinuity of each orbit as part of global well-posedness in $H^{-1}$.
+Killip, Vişan and Zhang proved uniform Sobolev bounds for $-1\le s<1$ on $\mathbb R$ and $\mathbb T$ through the trace series of a renormalized perturbation determinant. Their construction is the starting point here. On the line, Koch and Tataru constructed conserved energies for every $s\ge-1$. Killip and Vişan established boundedness and equicontinuity in $H^{-1}$, uniformly in time, as part of global well-posedness in $H^{-1}$.
 
 - R. Killip, M. Vişan and X. Zhang, *Low regularity conservation laws for integrable PDE*, [arXiv:1708.05362](https://arxiv.org/abs/1708.05362).
 - R. Killip and M. Vişan, *KdV is wellposed in H⁻¹*, [arXiv:1802.04851](https://arxiv.org/abs/1802.04851).
