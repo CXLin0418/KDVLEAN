@@ -1,5 +1,7 @@
 # KDVLEAN
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24888749.svg)](https://doi.org/10.5281/zenodo.24888749)
+
 A Lean 4 formalization, built on Mathlib, of uniform-in-time Sobolev bounds and spatial equicontinuity for solutions of the KdV equation on the real line and on the circle, for every real $s\ge-1$.
 
 The development is complete. Both main theorems are proved with no `sorry`, and every theorem in the library uses only Lean's standard axioms `propext`, `Classical.choice` and `Quot.sound`. The library has about 30,000 lines of Lean in 242 files, under the namespace `KdV`.
@@ -83,6 +85,8 @@ Killip, Vişan and Zhang proved uniform Sobolev bounds for $-1\le s<1$ on $\math
 ## Citation
 
 Use [`CITATION.cff`](CITATION.cff) (GitHub's "Cite this repository" button) and name the version you used.
+
+Version 1.0.0 is archived on Zenodo with the DOI [10.5281/zenodo.24888750](https://doi.org/10.5281/zenodo.24888750). The DOI [10.5281/zenodo.24888749](https://doi.org/10.5281/zenodo.24888749) covers all versions and always resolves to the latest one.
 
 ## License
 
