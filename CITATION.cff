@@ -4,19 +4,34 @@ message: >-
   If you use KDVLEAN, please cite it as below and identify the release or
   commit you used.
 type: software
-title: "KDVLEAN"
+title: "KDVLEAN: a Lean 4 formalization of Sobolev orbit bounds and spatial equicontinuity for KdV"
 version: "1.0.0"
+date-released: "2026-12-06"
 license: Apache-2.0
 authors:
   - family-names: "Chen"
     given-names: "Xilin"
+    orcid: "https://orcid.org/0009-0000-4770-6834"
+    affiliation: "Georgetown University"
 repository-code: "https://github.com/CXLin0418/KDVLEAN"
 abstract: >-
-  A modular Lean development of trace-series conservation, uniform Sobolev
-  bounds and spatial equicontinuity for supplied KdV trajectories on the
-  real line (real Schwartz profiles) and the unit circle (smooth real
-  periodic profiles). The library also includes reusable Hilbert-Schmidt,
-  trace-class and finite trace-calculus components.
+  KDVLEAN is a Lean 4 formalization, built on Mathlib, of uniform Sobolev
+  bounds and spatial equicontinuity for orbits of the Korteweg-de Vries
+  equation, for every real s >= -1, on the real line and on the circle.
+  For supplied solutions (real Schwartz trajectories on the line, smooth
+  real periodic trajectories on the circle), the two main theorems give an
+  H^s orbit bound that depends only on s and the initial radius,
+  propagation of H^s spatial equicontinuity and uniform Fourier-tail decay
+  to the whole orbit, and continuity in time into H^s. Existence and
+  uniqueness of solutions are not formalized. The argument starts from the
+  trace-series construction of Killip, Vişan and Zhang. The development
+  has no sorry and uses only the axioms propext, Classical.choice and
+  Quot.sound. It also contains conservation of the trace series alpha on
+  its Hilbert-Schmidt smallness domain and a KdV-independent library of
+  Hilbert-Schmidt and trace-class operators, kernel traces and derivatives
+  of trace polynomials. The proofs were developed with AI assistance
+  (OpenAI GPT-6 Astra through ChatGPT and Codex) under the author's
+  direction; the author reviewed the definitions and the main statements.
 keywords:
   - Korteweg-de Vries equation
   - Sobolev spaces
@@ -24,3 +39,4 @@ keywords:
   - trace ideals
   - formalized mathematics
   - Lean
+  - Mathlib
