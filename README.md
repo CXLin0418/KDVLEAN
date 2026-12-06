@@ -77,7 +77,7 @@ Comments in the sources carry labels such as `F02`, `C04` or `S2-01`, and some m
 Killip, Vişan and Zhang proved uniform Sobolev bounds for $-1\le s<1$ on $\mathbb R$ and $\mathbb T$ through the trace series of a renormalized perturbation determinant. Their construction is the starting point here. On the line, Koch and Tataru constructed conserved energies for every $s\ge-1$. Killip and Vişan established $H^{-1}$ boundedness and equicontinuity of each orbit as part of global well-posedness in $H^{-1}$.
 
 - R. Killip, M. Vişan and X. Zhang, *Low regularity conservation laws for integrable PDE*, [arXiv:1708.05362](https://arxiv.org/abs/1708.05362).
-- R. Killip and M. Vişan, *KdV is wellposed in $H^{-1}$*, [arXiv:1802.04851](https://arxiv.org/abs/1802.04851).
+- R. Killip and M. Vişan, *KdV is wellposed in H⁻¹*, [arXiv:1802.04851](https://arxiv.org/abs/1802.04851).
 - H. Koch and D. Tataru, *Conserved energies for the cubic NLS in 1-d*, [arXiv:1607.02534](https://arxiv.org/abs/1607.02534).
 
 ## Citation
